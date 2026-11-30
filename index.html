@@ -4,37 +4,112 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+
+    <link rel="stylesheet" href="./styles/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
+
     <title>Сложно сосредоточиться</title>
-    <script src="./scripts/script.js"></script>
+    <script src="./scripts/script.js" defer></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
       <nav class="header__theme-menu">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_light"
-            >
-              День
-            </button>
+            <button class="header__theme-menu-button header__theme-menu-button_type_light" type="button">День</button>
           </li>
           <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
-              disabled
-            >
-              Авто
-            </button>
+            <button class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto" disabled type="button">Авто</button>
           </li>
           <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_dark"
-            >
-              Неон
-            </button>
+            <button class="header__theme-menu-button header__theme-menu-button_type_dark" type="button">Неон</button>
           </li>
         </ul>
       </nav>
+      
+      <h1 class="header__title">
+        <span class="header__title-text">no focus</span>
+      </h1>
     </header>
+
+    <main class="main">
+      <section class="section">
+        <h2 class="section__title">Почему сосредоточиться так сложно</h2>
+        <div class="section__content">
+          <article class="card">
+            <h3 class="card__title title-decor">Многозадачность</h3>
+            <p class="card__text">Особенно сложно сосредоточиться, когда задач много и все они — важные. Где не легендарная многозадачность, когда ты хватаешься за миллион вещей и ни одну не доводишь до конца? И не только в том, что просто не существует. Исследователи выяснили, что мозгу тяжело концентрироваться даже на двух делах одновременно, а когда он пытается сделать несколько важных задач, организм пытается и выделяет кортизол и адреналин — «гормоны стресса». Из-за этого мы работаем неэффективно: ошибаемся и быстро устаем.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Реакция</h3>
+            <p class="card__text">С гормонами стресса всё понятно, но дальше — ещё интереснее. В нашей новой действительности стресс и тревожность стали постоянным фоном. Это вызывает защитную реакцию организма: приучит тот же гормон — кортизол. Он начинает вырабатываться в избытке, когда мы сталкиваемся с задачами, которые кажутся нам сложными. Например, смотрим лайки в соцсетях. В это время в организме вырабатывается дофамин — и мы чувствуем удовольствие. Получается замкнутый круг: чем больше отвлекаешься, тем больше удовольствия получаешь.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section__title">Что снижает концентрацию внимания?</h2>
+        <div class="section__content section__content_three-cols">
+          <article class="card">
+            <h3 class="card__title title-decor">Концентрация</h3>
+            <p class="card__text">Как концентрация может снижаться из-за... Концентрация? Любая стрессовая ситуация (и резко изменившийся мир в целом) заставляет нас постоянно сканировать окружающую среду на предмет опасности. Например, внезапно мир стал опасным, тревожность повсюду. Найти работу, быть собранным всё время — невозможно. Концентрация — мышца, и она может не выдержать, если не давать ей отдохнуть.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Еда</h3>
+            <p class="card__text">«Быстрые углеводы» — сахар, белый хлеб, сладости — мгновенно доставляют в мозг энергию и помогают ему лучше работать. Но уходит эта энергия тоже быстро, как и приходит. А мы в результате попадаем на «углеводные качели»: как только уровень глюкозы падает, мы чувствуем усталость и сонливость. И хотим ещё больше быстрых углеводов.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Гаджеты</h3>
+            <p class="card__text">Да-да, это та самая ситуация, когда на экране появляется «мало» — какое-то уведомление: в мессенджере, почте, а не компьютере — и мозг переключается с задачи на задачу. В результате мозг пытается переключиться с одной задачи на другую — и просто не может. А это вредит его состоянию: полное истощение. Получается, что чем больше времени мы проводим в гаджетах, тем больше времени требуется, чтобы вернуться к работе.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section__title">Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх секунд)</h2>
+        <div class="section__content">
+          <article class="card">
+            <h3 class="card__title title-decor">Практика: небо и облака</h3>
+            <p class="card__text">Можно вообще попробовать включить в себя «белые шумы» или нейромузыку. Включите расслабляющую музыку или шумы природы. Или листья в руке. Тут дело в лёгкой медитации, которая помогает успокоиться. Ведь часто именно тревожные мысли о сложных задачах как раз и мешают эти сложные задачи делать. В такие моменты можно закрыть глаза и представить, что часто нужно — это я, а облака — тревожные мысли. И сколько бы их ни было — очень всегда будут где-то там, за тучами, и никуда не денутся. Это упражнение поможет вернуться в настоящий момент, а не в переживаниях о постоянных проблемах из будущего.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Больше музыки</h3>
+            <p class="card__text">Но я люблю, и я не люблю. Любимая песня может быть связана с сильными положительными эмоциями, которые тоже очень сильно влияют на наше настроение и состояние. Мозг начинает вырабатывать эндорфины — гормоны счастья. Так что хорошая музыка не просто поднимает настроение, но и помогает сосредоточиться.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Прогуляйтесь</h3>
+            <p class="card__text">Или даже пробегитесь. Лучше найти парк или лес: один экспедитор показал, что созерцание природы помогает восстанавливать внимание. И что интереснее: городских жителей спасает даже просмотр видео с природой. Как только человек посмотрит на видео с природой, в его крови падает уровень кортизола — гормона стресса. Так что если нет времени на прогулку, посмотрите видео с природой, чтобы вернуться к работе.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Хорошо спать</h3>
+            <p class="card__text">Ну, это тот случай, когда мы выспались, а не когда «что-то не выспался». Выспавшийся человек чувствует себя отдохнувшим, у него есть силы на новые задачи, он сконцентрирован. И это тоже важно — сон. Поэтому, если вы понимаете, что завтра у вас сложный день, ложитесь спать раньше. В идеале — за 8 часов до подъема.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section_gallery">
+        <h2 class="section__title">А можно я картинок?</h2>
+        <div class="gallery">
+          <img class="gallery__image gallery__image_type_sunset" src="./images/sunset.png" alt="Закат над морем в неоновых тонах" loading="lazy" />
+          <img class="gallery__image gallery__image_type_ice-cream" src="./images/ice-cream.png" alt="Мороженое с ярким розовым топпингом" loading="lazy" />
+          <img class="gallery__image gallery__image_type_tape" src="./images/tape.png" alt="Кассета с неоновой подсветкой" loading="lazy" />
+          <img class="gallery__image gallery__image_type_books" src="./images/books.png" alt="Стопка книг на фоне неонового света" loading="lazy" />
+          <img class="gallery__image gallery__image_type_street" src="./images/street.png" alt="Ночная улица с неоновыми вывесками" loading="lazy" />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+      <h2 class="footer__title">focus</h2>
+    </footer>
   </body>
 </html>

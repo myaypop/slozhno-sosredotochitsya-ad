@@ -1,5 +1,344 @@
-/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
-
+/* Основные стили для страницы */
 .page {
-  /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  background-color: var(--bg-color);
+  background-image: var(--bg-image);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  color: var(--text-color);
+  font-family: var(--main-font);
+  font-size: var(--text-size);
+  line-height: 1.3;
+}
+
+/* Декоративные уголки */
+.decorated-zone {
+  position: relative;
+  padding: var(--gap-m);
+  min-block-size: 100vh;
+  display: grid;
+}
+
+.decorated-zone::before,
+.decorated-zone::after {
+  content: '';
+  position: absolute;
+  inline-size: 25px;
+  block-size: 25px;
+}
+
+.decorated-zone::before {
+  inset-block-start: var(--gap-m);
+  inset-inline-end: var(--gap-m);
+  border-block-start: 1px solid var(--accent-color);
+  border-inline-end: 1px solid var(--accent-color);
+}
+
+.decorated-zone::after {
+  inset-block-end: var(--gap-m);
+  inset-inline-start: var(--gap-m);
+  border-block-end: 1px solid var(--accent-color);
+  border-inline-start: 1px solid var(--accent-color);
+}
+
+/* Шапка */
+.header {
+  display: grid;
+  grid-template-rows: 1fr auto 1fr;
+  align-items: start;
+}
+
+.header__theme-menu {
+  justify-self: end;
+  margin-block-start: var(--gap-m);
+}
+
+.header__theme-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-s);
+}
+
+.header__theme-menu-button {
+  border: 1px solid transparent;
+  padding: 2px 13px;
+  color: var(--btn-color);
+  text-transform: lowercase;
+  background-color: transparent;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.header__theme-menu-button:hover {
+  border-color: var(--btn-hover-border);
+}
+
+.header__theme-menu-button:focus {
+  outline: none;
+}
+
+.header__theme-menu-button:focus-visible {
+  border-block-end: 1px solid var(--btn-active-border);
+}
+
+.header__theme-menu-button_active {
+  border-color: var(--btn-active-border);
+  pointer-events: none;
+}
+
+.header__title {
+  align-self: center;
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  color: var(--title-color);
+  text-shadow: 4px 4px 0 var(--accent-color);
+  text-transform: lowercase;
+  font-weight: bold;
+  line-height: 0.825;
+  margin-block: var(--gap-xl);
+  /* Убрали отрицательный отступ для мобильных, чтобы не обрезалось */
+  margin-inline-start: 0; 
+}
+
+
+/* Секции */
+.main {
+  display: grid;
+  gap: var(--gap-l);
+  padding-block: var(--gap-l);
+}
+
+.section {
+  display: grid;
+  gap: var(--gap-m);
+}
+
+.section__title {
+  color: var(--accent-color);
+  font-size: var(--text-size);
+  font-weight: bold;
+}
+
+.section__content {
+  display: grid;
+  gap: var(--gap-m);
+}
+
+.card {
+  display: grid;
+  gap: var(--gap-s);
+}
+
+.title-decor {
+  color: var(--title-decor-text);
+  background-color: var(--title-decor-bg);
+  display: inline-block;
+  padding: 2px 10px;
+  width: fit-content;
+}
+
+.card__title {
+  font-size: var(--text-size);
+  font-weight: bold;
+}
+
+.card__text {
+  font-size: var(--text-size);
+}
+
+/* Ссылки */
+.card__text a {
+  text-decoration: none;
+  text-shadow: 2px 2px 0 var(--accent-color);
+}
+
+.card__text a:hover {
+  border-block-end: 1px solid var(--text-color);
+}
+
+.card__text a:focus {
+  outline: none;
+}
+
+.card__text a:focus-visible {
+  outline: 1px solid var(--text-color);
+}
+
+/* Галерея */
+.section_gallery {
+  gap: var(--gap-s);
+}
+
+.gallery {
+  display: grid;
+  gap: var(--gap-s);
+  grid-template-columns: 1fr;
+}
+
+.gallery__image {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Футер */
+.footer {
+  display: grid;
+  place-items: center;
+}
+
+.footer__title {
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  color: var(--title-color);
+  text-shadow: 2px 2px 0 var(--accent-color);
+  text-transform: lowercase;
+  font-weight: bold;
+  line-height: 0.825;
+}
+
+/* ========== АДАПТИВ ========== */
+
+/* Планшет (от 768px) */
+@media (width >= 768px) {
+  .decorated-zone {
+    padding: var(--gap-m) var(--gap-l);
+  }
+
+  .decorated-zone::before {
+    inset-block-start: var(--gap-m);
+    inset-inline-end: var(--gap-m);
+  }
+
+  .decorated-zone::after {
+    inset-block-end: var(--gap-m);
+    inset-inline-start: var(--gap-m);
+  }
+
+  .header {
+    grid-template-rows: auto 1fr auto;
+  }
+  
+  .header__theme-menu {
+    justify-self: start;
+    margin-block-start: 0;
+  }
+
+  .header__theme-menu-list {
+    flex-direction: row;
+  }
+
+  .header__title {
+    margin-inline-start: -40px;
+    margin-block-end: 40px;
+    font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+
+  .main {
+    gap: var(--gap-xl);
+    padding-block: var(--gap-xl);
+  }
+
+  /* Сетка секций */
+  .section {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .section__title {
+    grid-column: 1;
+  }
+
+  .section__content {
+    grid-column: 2;
+  }
+
+  /* Сетка галереи на планшете */
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+    /* Задаем явную высоту строк, чтобы картинки были одинаковыми */
+    grid-template-rows: repeat(3, 200px); 
+    gap: var(--gap-m);
+  }
+
+  /* Настраиваем, какие картинки занимают сколько места */
+  .gallery__image_type_sunset {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .gallery__image_type_ice-cream {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .gallery__image_type_tape {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .gallery__image_type_books {
+    grid-column: 1;
+    grid-row: 2 / 4; /* Книги занимают 2 строки */
+  }
+  .gallery__image_type_street {
+    grid-column: 2;
+    grid-row: 3;
+  }
+}
+
+/* Десктоп (от 1024px) */
+@media (width >= 1024px) {
+  .header__theme-menu {
+    justify-self: center;
+    margin-block-start: var(--gap-m);
+  }
+
+  .header__theme-menu-list {
+    gap: var(--gap-m);
+  }
+
+  .header__title {
+    font-size: 157px;
+    margin-inline-start: -20px;
+    margin-block-end: 60px;
+  }
+
+  /* Сетка секций на десктопе */
+  .section {
+    grid-template-columns: 1fr 3fr;
+  }
+
+  .section__content_three-cols {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--gap-m);
+    grid-column: 2 / -1;
+  }
+
+  /* Сетка галереи на десктопе */
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto auto auto;
+    gap: var(--gap-m);
+  }
+
+  .gallery__image_type_sunset {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .gallery__image_type_ice-cream {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .gallery__image_type_tape {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .gallery__image_type_books {
+    grid-column: 1;
+    grid-row: 2 / 4;
+  }
+
+  .gallery__image_type_street {
+    grid-column: 2;
+    grid-row: 2 / 4;
+  }
 }

@@ -1,4 +1,27 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root {
+  /* Основные цвета (Тёмная тема) */
+  --bg-color: #000028;
+  --bg-image: url('../images/cover-image-dark.png');
+  --text-color: #F1B2CE;
+  --accent-color: #FF0070;
+  --title-color: #DB00FF;
+  
+  /* Плашки для текста */
+  --title-decor-bg: #FF0070;
+  --title-decor-text: #000028;
+  
+  /* Кнопки меню */
+  --btn-color: #FF0070;
+  --btn-hover-border: rgba(255, 0, 112, 0.4);
+  --btn-active-border: #FF0070;
+
+  /* Шрифты */
+  --main-font: 'IBM Plex mono', monospace;
+  --text-size: 18px;
+
+  /* Отступы */
+  --gap-s: 10px;
+  --gap-m: 20px;
+  --gap-l: 40px;
+  --gap-xl: 60px;
+}
